@@ -1,0 +1,8 @@
+# Exclude installed packages, build output, and local settings.
+/node_modules/
+/dist/
+/.idea/
+/.vscode/
+*.local
+.env
+.env.*

@@ -1,0 +1,6 @@
+# Exclude downloaded dependencies, build output, and personal IDE settings.
+backend/target/
+frontend/node_modules/
+frontend/dist/
+.idea/
+.vscode/
